@@ -1,0 +1,28 @@
+content:
+  - name: alm-summit
+    type: file
+    path: alm-summit.html
+  - name: aruba-cli
+    type: file
+    path: aruba-cli.html
+  - name: centralization
+    type: file
+    path: centralization.html
+  - name: channapatna
+    type: file
+    path: channapatna.html
+  - name: identt
+    type: file
+    path: identt.html
+  - name: index
+    type: file
+    path: index.html
+  - name: product-communication
+    type: file
+    path: product-communication.html
+  - name: resume
+    type: file
+    path: resume.html
+  - name: writing-workshops
+    type: file
+    path: writing-workshops.html
