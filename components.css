@@ -1,0 +1,148 @@
+:root {
+  --bg: #f5f3ee;
+  --ink: #171714;
+  --muted: #65655f;
+  --line: #cecdc5;
+  --accent: #d7ef42;
+  --focus: #6d8100;
+  --font-body: Manrope, Arial, sans-serif;
+  --font-mono: 'DM Mono', monospace;
+  --space-small: .5rem;
+  --space-medium: 1rem;
+  --space-large: 1.5rem;
+  --space-section: 2rem;
+  --radius-pill: 40px;
+  --reading-width: 800px;
+  --card-ratio: 16 / 10;
+}
+
+.project-cover,
+.card-image,
+.module-media img,
+.module-media video {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.project-cover {
+  margin-top: var(--space-section);
+  max-height: 65vh;
+  object-fit: cover;
+}
+
+.project .card-image {
+  aspect-ratio: var(--card-ratio);
+  object-fit: cover;
+  transition: transform .2s;
+}
+
+.project:hover .card-image { transform: translateY(-3px); }
+.art-default { --tile: var(--accent); --tileink: var(--ink); }
+
+.casebody > :is(.module-rich-text, .module-tags, .module-card, .module-media,
+                .module-gallery, .module-quote, .module-metrics, .module-callout) {
+  margin: 0 0 var(--space-section);
+}
+
+.module-rich-text a, .module-media a { text-decoration: underline; }
+.module-rich-text img { max-width: 100%; height: auto; }
+.module-rich-text pre { overflow: auto; }
+
+.module-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-small);
+  list-style: none;
+  padding: 0;
+}
+
+.module-tags li {
+  border: 1px solid var(--line);
+  border-radius: var(--radius-pill);
+  padding: .25rem .75rem;
+  font: .75rem var(--font-mono);
+}
+
+.module-card,
+.module-callout,
+.module-metrics > div {
+  border: 1px solid var(--line);
+  padding: var(--space-large);
+}
+
+.module-card h3:first-child,
+.module-callout h3:first-child,
+.module-quote blockquote p:first-child { margin-top: 0; }
+.module-card p:last-child,
+.module-callout p:last-child,
+.module-quote blockquote p:last-child { margin-bottom: 0; }
+
+.module-media { margin: 0; }
+.module-media figcaption, .module-quote figcaption {
+  color: var(--muted);
+  font-size: .875rem;
+  margin-top: var(--space-small);
+}
+
+.module-gallery,
+.module-metrics {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));
+  gap: var(--space-medium);
+}
+
+.module-gallery img { aspect-ratio: var(--card-ratio); object-fit: cover; }
+.module-quote, .module-callout { border-inline-start: 3px solid var(--focus); }
+.module-quote { padding-inline-start: var(--space-large); }
+.module-quote blockquote { margin: 0; }
+.casebody .module-quote blockquote p { font-size: clamp(1.25rem, 3vw, 1.75rem); }
+.module-metrics dd {
+  margin: 0;
+  font-size: clamp(1.75rem, 4vw, 3rem);
+  font-weight: 800;
+  line-height: 1.1;
+}
+
+.module-metrics dt { font: .875rem var(--font-mono); }
+
+.palette {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-medium);
+  list-style: none;
+  padding: 0;
+  font: .875rem var(--font-mono);
+}
+
+.swatch {
+  display: block;
+  width: 7rem;
+  height: 3rem;
+  border: 1px solid var(--line);
+  margin-bottom: var(--space-small);
+}
+
+.swatch-background { background: var(--bg); }
+.swatch-ink { background: var(--ink); }
+.swatch-muted { background: var(--muted); }
+.swatch-line { background: var(--line); }
+.swatch-accent { background: var(--accent); }
+
+/* The CMS preview uses Sveltia's field markup. */
+[data-key-path='title'] p {
+  font: 800 clamp(2rem, 6vw, 3.5rem)/1 var(--font-body);
+  letter-spacing: -.06em;
+}
+
+[data-key-path='description'] p { color: var(--muted); }
+[data-typed-key-path='modules.*<heading>.text'] p {
+  font-weight: 800;
+  font-size: 1.5rem;
+}
+
+[data-typed-key-path='modules.*<quote>.text'],
+[data-typed-key-path='modules.*<callout>.content'] {
+  border-inline-start: 3px solid var(--focus);
+  padding-inline-start: var(--space-medium);
+}

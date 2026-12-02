@@ -1,0 +1,7 @@
+{% for module in include.items %}
+  {% case module.type %}
+    {% when 'heading', 'rich_text', 'tags', 'card', 'image', 'gallery', 'quote', 'video', 'metrics', 'callout' %}
+      {% assign component = module.type | prepend: 'components/' | append: '.html' %}
+      {% include {{ component }} item=module %}
+  {% endcase %}
+{% endfor %}

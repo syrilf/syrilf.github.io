@@ -1,15 +1,22 @@
 # Portfolio — GitHub Pages
 
-All HTML, CSS and JavaScript files belong in the same repository root. No build step is needed.
+GitHub Pages builds this portfolio with Jekyll. The existing case studies have their original HTML URLs. Sveltia CMS entries in `_projects` build to `/projects/<slug>/` and appear in Selected work on the homepage.
 
 ## Preview
-Open index.html in a browser, or run `python -m http.server 8000` in this folder and open http://localhost:8000.
+With Ruby and the `github-pages` gem installed, run `jekyll serve` from the repository root. Open the local address shown by Jekyll and visit `/design-system.html` for the component examples.
 
 ## Publish
-1. Create a public GitHub repository named YOUR-USERNAME.github.io (or a project repository).
-2. Upload all HTML files, style.css, script.js and .nojekyll to the repository root.
-3. In Settings > Pages, choose Deploy from a branch, main, / (root), then Save.
-4. Open the URL GitHub Pages provides.
+Set **Settings → Pages → Source** to **GitHub Actions** if it is not already selected. The Pages workflow builds and publishes on pushes to `main`, including saves made by Sveltia.
+
+## Author projects
+
+Open `/admin/` and select **Projects**. **Content** is the opening Markdown body. Add and reorder items under **Content Modules** to control the rest of the page. Use **Homepage Filters** to include the project when a visitor selects a category. Every entry appears under **All work**. **Tags** appear on the project page.
+
+The editor supports rich text in **Content**, **Rich Text**, and **Callout**. Its built-in preview uses the portfolio stylesheet on Sveltia's field markup. To view the full Jekyll layout, build the site or open the published project. Use a direct MP4 or WebM file URL or upload the file when adding a **Video** module. Add WebVTT captions for videos with speech.
+
+## Add a module
+
+Add its fields to the `modules.types` list in `admin/config.yml`, create the matching `_includes/components/<type>.html` include, and add the type to `_includes/modules.html`. Add sample data in `_data/design_system.yml` and component styles in `components.css`.
 
 ## Before publishing
 - Replace the draft contact text in the footer of every HTML page with actual email and LinkedIn links.

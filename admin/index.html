@@ -9,5 +9,10 @@
 </head>
 <body>
     <script src="https://unpkg.com/@sveltia/cms/dist/sveltia-cms.js"></script>
+    <script>
+        CMS.registerPreviewStyle(new URL('../style.css', window.location.href).href, {
+            collection: 'projects'
+        });
+    </script>
 </body>
 </html>

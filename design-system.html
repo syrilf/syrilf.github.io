@@ -1,0 +1,18 @@
+---
+layout: portfolio
+title: Design system
+---
+<header class="casehero">
+  <h1>{{ page.title }}</h1>
+</header>
+<div class="casebody">
+  <h2>Color</h2>
+  <ul class="palette">
+    <li><span class="swatch swatch-background"></span>Background</li>
+    <li><span class="swatch swatch-ink"></span>Ink</li>
+    <li><span class="swatch swatch-muted"></span>Muted text</li>
+    <li><span class="swatch swatch-line"></span>Border</li>
+    <li><span class="swatch swatch-accent"></span>Accent</li>
+  </ul>
+  {% include modules.html items=site.data.design_system %}
+</div>

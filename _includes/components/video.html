@@ -1,0 +1,15 @@
+{% capture video_url %}{% include components/url.html path=include.item.src %}{% endcapture %}
+<figure class="module-media">
+  <video controls playsinline preload="metadata" aria-label="{{ include.item.title | escape }}"
+    {% if include.item.poster %}{% capture poster_url %}{% include components/url.html path=include.item.poster %}{% endcapture %}poster="{{ poster_url | strip | escape }}"{% endif %}>
+    <source src="{{ video_url | strip | escape }}">
+    {% if include.item.captions %}
+      {% capture captions_url %}{% include components/url.html path=include.item.captions %}{% endcapture %}
+      <track kind="captions" src="{{ captions_url | strip | escape }}" srclang="{{ include.item.captions_language | default: 'en' | escape }}">
+    {% endif %}
+  </video>
+  <figcaption>
+    {{ include.item.title | escape }}
+    <a href="{{ video_url | strip | escape }}">Open video file ↗</a>
+  </figcaption>
+</figure>

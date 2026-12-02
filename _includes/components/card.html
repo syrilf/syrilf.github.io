@@ -1,0 +1,28 @@
+{% capture card_url %}{% include components/url.html path=include.item.url %}{% endcapture %}
+{% assign card_image = include.item.cover | default: include.item.src %}
+{% if include.homepage %}
+<a class="project" data-categories="{{ include.item.categories | join: ' ' | escape }}" href="{{ card_url | strip | escape }}">
+{% else %}
+<aside class="module-card">
+{% endif %}
+  {% if card_image %}
+    {% capture card_image_url %}{% include components/url.html path=card_image %}{% endcapture %}
+    {% assign card_alt = include.item.cover_alt | default: include.item.alt %}
+    <img class="card-image" src="{{ card_image_url | strip | escape }}" alt="{{ card_alt | escape }}" loading="lazy">
+  {% elsif include.homepage %}
+    <div class="art art-default" aria-hidden="true">
+      <span class="mono">Selected work</span>
+      <b>{{ include.item.title | escape }}</b>
+    </div>
+  {% endif %}
+  {% if include.homepage %}
+    <h3>{{ include.item.title | escape }} ↗</h3>
+  {% else %}
+    <h3><a href="{{ card_url | strip | escape }}">{{ include.item.title | escape }} ↗</a></h3>
+  {% endif %}
+  {% if include.item.description %}<p>{{ include.item.description | escape }}</p>{% endif %}
+{% if include.homepage %}
+</a>
+{% else %}
+</aside>
+{% endif %}

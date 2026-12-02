@@ -1,13 +1,11 @@
-
 backend:
-  name: github
-  repo: syrilf/syrilf.github.io
-  branch: main
-  auth_methods: [token]
-
+  name: "github"
+  repo: "syrilf/syrilf.github.io"
+  branch: "main"
+  auth_methods:
+    - "token"
 media_folder: "assets/images/uploads"
 public_folder: "/assets/images/uploads"
-
 collections:
   - name: "projects"
     label: "Projects"
@@ -15,67 +13,191 @@ collections:
     folder: "_projects"
     create: true
     slug: "{{slug}}"
-
     fields:
-      - label: "Title"
-        name: "title"
+      - name: "title"
+        label: "Title"
         widget: "string"
-
-      - label: "Description"
-        name: "description"
+      - name: "description"
+        label: "Description"
         widget: "text"
-
-      - label: "Cover Image"
-        name: "cover"
+      - name: "cover"
+        label: "Cover Image"
         widget: "image"
         required: false
-
-      - label: "Tags"
-        name: "tags"
+      - name: "cover_alt"
+        label: "Cover Alternative Text"
+        widget: "string"
+        required: false
+      - name: "tags"
+        label: "Tags"
         widget: "list"
         required: false
-
-      - label: "Content"
-        name: "body"
+      - name: "categories"
+        label: "Homepage Filters"
+        widget: "select"
+        required: false
+        multiple: true
+        options:
+          - label: "Strategy"
+            value: "strategy"
+          - label: "Writing & content"
+            value: "writing"
+          - label: "Design"
+            value: "design"
+      - name: "body"
+        label: "Content"
         widget: "richtext"
-
-      - label: "Content Modules"
-        name: "modules"
+        required: false
+        hint: "This appears above the content modules. Use a Rich Text module to place text between other modules."
+      - name: "modules"
+        label: "Content Modules"
         widget: "list"
         required: false
         types:
-
-          - label: "Rich Text"
-            name: "rich_text"
+          - name: "heading"
+            label: "Heading"
             widget: "object"
             fields:
-              - label: "Content"
-                name: "content"
+              - name: "text"
+                label: "Heading"
+                widget: "string"
+              - name: "level"
+                label: "Level"
+                widget: "select"
+                options:
+                  - label: "Section heading (H2)"
+                    value: "h2"
+                  - label: "Subheading (H3)"
+                    value: "h3"
+                default: "h2"
+          - name: "rich_text"
+            label: "Rich Text"
+            widget: "object"
+            fields:
+              - name: "content"
+                label: "Content"
                 widget: "richtext"
-
-          - label: "Image"
-            name: "image"
+          - name: "tags"
+            label: "Tags"
             widget: "object"
             fields:
-              - label: "Image"
-                name: "src"
-                widget: "image"
-              - label: "Alternative Text"
-                name: "alt"
-                widget: "string"
-              - label: "Caption"
-                name: "caption"
-                widget: "string"
-                required: false
-
-          - label: "Quote"
-            name: "quote"
+              - name: "tags"
+                label: "Tags"
+                widget: "list"
+          - name: "card"
+            label: "Card"
             widget: "object"
             fields:
-              - label: "Quote"
-                name: "text"
+              - name: "title"
+                label: "Title"
+                widget: "string"
+              - name: "url"
+                label: "Link"
+                widget: "string"
+                hint: "Use a site-relative path or a full HTTPS URL."
+              - name: "description"
+                label: "Description"
                 widget: "text"
-              - label: "Attribution"
-                name: "author"
+                required: false
+              - name: "src"
+                label: "Image"
+                widget: "image"
+                required: false
+              - name: "alt"
+                label: "Alternative Text"
                 widget: "string"
                 required: false
+          - name: "image"
+            label: "Image"
+            widget: "object"
+            fields:
+              - name: "src"
+                label: "Image"
+                widget: "image"
+              - name: "alt"
+                label: "Alternative Text"
+                widget: "string"
+              - name: "caption"
+                label: "Caption"
+                widget: "string"
+                required: false
+          - name: "gallery"
+            label: "Gallery"
+            widget: "object"
+            fields:
+              - name: "images"
+                label: "Images"
+                widget: "list"
+                min: 1
+                fields:
+                  - name: "src"
+                    label: "Image"
+                    widget: "image"
+                  - name: "alt"
+                    label: "Alternative Text"
+                    widget: "string"
+                  - name: "caption"
+                    label: "Caption"
+                    widget: "string"
+                    required: false
+          - name: "quote"
+            label: "Quote"
+            widget: "object"
+            fields:
+              - name: "text"
+                label: "Quote"
+                widget: "text"
+              - name: "author"
+                label: "Attribution"
+                widget: "string"
+                required: false
+          - name: "video"
+            label: "Video"
+            widget: "object"
+            fields:
+              - name: "title"
+                label: "Title"
+                widget: "string"
+              - name: "src"
+                label: "Video File"
+                widget: "file"
+                hint: "Upload a browser-playable MP4 or WebM, or use a direct HTTPS file URL."
+              - name: "poster"
+                label: "Poster Image"
+                widget: "image"
+                required: false
+              - name: "captions"
+                label: "WebVTT Captions"
+                widget: "file"
+                required: false
+              - name: "captions_language"
+                label: "Caption Language"
+                widget: "string"
+                required: false
+                default: "en"
+          - name: "metrics"
+            label: "Metrics"
+            widget: "object"
+            fields:
+              - name: "items"
+                label: "Metrics"
+                widget: "list"
+                min: 1
+                fields:
+                  - name: "value"
+                    label: "Value"
+                    widget: "string"
+                  - name: "label"
+                    label: "Label"
+                    widget: "string"
+          - name: "callout"
+            label: "Callout"
+            widget: "object"
+            fields:
+              - name: "title"
+                label: "Title"
+                widget: "string"
+                required: false
+              - name: "content"
+                label: "Content"
+                widget: "richtext"

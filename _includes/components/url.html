@@ -1,0 +1,13 @@
+{%- assign path = include.path | strip -%}
+{%- assign prefix = path | slice: 0, 2 -%}
+{%- assign first = path | slice: 0, 1 -%}
+{%- assign http = path | slice: 0, 7 | downcase -%}
+{%- assign https = path | slice: 0, 8 | downcase -%}
+{%- if path != '' -%}
+  {%- if http == 'http://' or https == 'https://' or prefix == '//' or first == '#' -%}
+    {{- path -}}
+  {%- else -%}
+    {%- if first != '/' -%}{%- assign path = path | prepend: '/' -%}{%- endif -%}
+    {{- path | relative_url -}}
+  {%- endif -%}
+{%- endif -%}

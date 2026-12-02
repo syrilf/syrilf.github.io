@@ -1,0 +1,46 @@
+- type: heading
+  text: Typography and rich text
+- type: rich_text
+  content: |
+    The portfolio uses **Manrope** for headings and body copy, and **DM Mono** for labels.
+    [Selected work](./#work) puts them together.
+
+    - Use headings to organize the case study.
+    - Use captions to explain what a reader should notice.
+- type: tags
+  tags: [Content strategy, Design, Writing]
+- type: heading
+  text: Cards and media
+- type: card
+  title: SAP ALM Summit APJ
+  description: Communication strategy and creative leadership.
+  url: /alm-summit.html
+- type: image
+  src: https://picsum.photos/id/341/960/640.webp
+  alt: Sample photograph from Lorem Picsum
+  caption: A single image with a caption.
+- type: gallery
+  images:
+    - src: https://picsum.photos/id/10/640/400.webp
+      alt: Forest in a mountain valley
+      caption: A wide crop.
+    - src: https://picsum.photos/id/29/640/400.webp
+      alt: Mountain ridge below a cloudy sky
+      caption: A second image in the gallery.
+- type: video
+  title: Flower close-up
+  src: https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4
+- type: heading
+  text: Quotes, metrics and callouts
+- type: quote
+  text: We wanted readers to find the answer before they had to ask for help.
+  author: Example project interview
+- type: metrics
+  items:
+    - label: Years of experience
+      value: 7+
+    - label: Original case studies
+      value: "7"
+- type: callout
+  title: Workshop takeaway
+  content: Give every piece of content **one clear job** before drafting.

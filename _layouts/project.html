@@ -1,0 +1,17 @@
+---
+layout: portfolio
+---
+<header class="casehero">
+  <a class="back" href="{{ '/' | relative_url }}#work">← Back to selected work</a>
+  <h1>{{ page.title | escape }}</h1>
+  {% if page.description %}<p class="intro">{{ page.description | escape }}</p>{% endif %}
+  {% include components/tags.html item=page %}
+  {% if page.cover %}
+    {% capture cover_url %}{% include components/url.html path=page.cover %}{% endcapture %}
+    <img class="project-cover" src="{{ cover_url | strip | escape }}" alt="{{ page.cover_alt | escape }}">
+  {% endif %}
+</header>
+<article class="casebody">
+  {% include components/rich_text.html html=content %}
+  {% include modules.html items=page.modules %}
+</article>

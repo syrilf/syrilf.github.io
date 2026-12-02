@@ -1,0 +1,7 @@
+{% assign rich_text = include.html | default: include.item.content %}
+{% assign rich_text_check = rich_text | strip %}
+{% if rich_text_check != '' %}
+  <div class="module-rich-text">
+    {% if include.html %}{{ rich_text }}{% else %}{{ rich_text | markdownify }}{% endif %}
+  </div>
+{% endif %}

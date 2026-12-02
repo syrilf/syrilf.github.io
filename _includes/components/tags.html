@@ -1,0 +1,7 @@
+{% if include.item.tags.size > 0 %}
+  <ul class="module-tags" aria-label="Tags">
+    {% for tag in include.item.tags %}
+      <li>{{ tag | escape }}</li>
+    {% endfor %}
+  </ul>
+{% endif %}

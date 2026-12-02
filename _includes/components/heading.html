@@ -1,0 +1,5 @@
+{% if include.item.level == 'h3' %}
+  <h3>{{ include.item.text | escape }}</h3>
+{% else %}
+  <h2>{{ include.item.text | escape }}</h2>
+{% endif %}

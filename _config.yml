@@ -1,4 +1,6 @@
 title: Portfolio
+exclude:
+  - README.md
 
 collections:
   projects:

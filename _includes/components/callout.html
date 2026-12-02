@@ -1,0 +1,4 @@
+<aside class="module-callout">
+  {% if include.item.title and include.item.title != '' %}<h3>{{ include.item.title | escape }}</h3>{% endif %}
+  {% include components/rich_text.html item=include.item %}
+</aside>

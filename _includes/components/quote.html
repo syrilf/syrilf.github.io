@@ -1,0 +1,6 @@
+<figure class="module-quote">
+  <blockquote><p>{{ include.item.text | escape | newline_to_br }}</p></blockquote>
+  {% if include.item.author and include.item.author != '' %}
+    <figcaption>{{ include.item.author | escape }}</figcaption>
+  {% endif %}
+</figure>

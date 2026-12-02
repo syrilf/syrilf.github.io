@@ -1,0 +1,7 @@
+{% capture image_url %}{% include components/url.html path=include.item.src %}{% endcapture %}
+<figure class="module-media">
+  <img src="{{ image_url | strip | escape }}" alt="{{ include.item.alt | escape }}" loading="lazy">
+  {% if include.item.caption and include.item.caption != '' %}
+    <figcaption>{{ include.item.caption | escape }}</figcaption>
+  {% endif %}
+</figure>

@@ -1,0 +1,8 @@
+<dl class="module-metrics">
+  {% for metric in include.item.items %}
+    <div>
+      <dt>{{ metric.label | escape }}</dt>
+      <dd>{{ metric.value | escape }}</dd>
+    </div>
+  {% endfor %}
+</dl>

@@ -1,0 +1,5 @@
+<div class="module-gallery">
+  {% for image in include.item.images %}
+    {% include components/image.html item=image %}
+  {% endfor %}
+</div>
