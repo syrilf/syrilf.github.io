@@ -1,0 +1,81 @@
+
+backend:
+  name: github
+  repo: syrilf/syrilf.github.io
+  branch: main
+  auth_methods: [token]
+
+media_folder: "assets/images/uploads"
+public_folder: "/assets/images/uploads"
+
+collections:
+  - name: "projects"
+    label: "Projects"
+    label_singular: "Project"
+    folder: "_projects"
+    create: true
+    slug: "{{slug}}"
+
+    fields:
+      - label: "Title"
+        name: "title"
+        widget: "string"
+
+      - label: "Description"
+        name: "description"
+        widget: "text"
+
+      - label: "Cover Image"
+        name: "cover"
+        widget: "image"
+        required: false
+
+      - label: "Tags"
+        name: "tags"
+        widget: "list"
+        required: false
+
+      - label: "Content"
+        name: "body"
+        widget: "richtext"
+
+      - label: "Content Modules"
+        name: "modules"
+        widget: "list"
+        required: false
+        types:
+
+          - label: "Rich Text"
+            name: "rich_text"
+            widget: "object"
+            fields:
+              - label: "Content"
+                name: "content"
+                widget: "richtext"
+
+          - label: "Image"
+            name: "image"
+            widget: "object"
+            fields:
+              - label: "Image"
+                name: "src"
+                widget: "image"
+              - label: "Alternative Text"
+                name: "alt"
+                widget: "string"
+              - label: "Caption"
+                name: "caption"
+                widget: "string"
+                required: false
+
+          - label: "Quote"
+            name: "quote"
+            widget: "object"
+            fields:
+              - label: "Quote"
+                name: "text"
+                widget: "text"
+              - label: "Attribution"
+                name: "author"
+                widget: "string"
+                required: false
