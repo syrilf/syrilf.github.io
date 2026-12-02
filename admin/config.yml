@@ -44,6 +44,97 @@ collections:
             value: "writing"
           - label: "Design"
             value: "design"
+      - name: "permalink"
+        label: "Legacy URL"
+        widget: "hidden"
+        required: false
+      - name: "homepage_order"
+        label: "Homepage Order"
+        widget: "number"
+        required: false
+        value_type: "int"
+        min: 1
+      - name: "project_details"
+        label: "Case Study Details"
+        widget: "object"
+        required: false
+        collapsed: true
+        fields:
+          - name: "card_title"
+            label: "Homepage Card Title"
+            widget: "string"
+            required: false
+          - name: "eyebrow"
+            label: "Case Study Label"
+            widget: "string"
+            required: false
+          - name: "intro"
+            label: "Intro"
+            widget: "text"
+            required: false
+          - name: "meta_description"
+            label: "Search Description"
+            widget: "text"
+            required: false
+          - name: "artwork"
+            label: "Typographic Cover"
+            widget: "object"
+            required: false
+            collapsed: true
+            fields:
+              - name: "background"
+                label: "Background Color"
+                widget: "string"
+                required: false
+                pattern:
+                  - "^#[0-9a-fA-F]{6}$"
+                  - "Enter a six-digit hex color."
+              - name: "foreground"
+                label: "Text Color"
+                widget: "string"
+                required: false
+                pattern:
+                  - "^#[0-9a-fA-F]{6}$"
+                  - "Enter a six-digit hex color."
+              - name: "label"
+                label: "Cover Label"
+                widget: "string"
+                required: false
+              - name: "headline"
+                label: "Cover Headline"
+                widget: "text"
+                required: false
+              - name: "caption"
+                label: "Homepage Cover Caption"
+                widget: "string"
+                required: false
+              - name: "project_caption"
+                label: "Case Study Cover Caption"
+                widget: "string"
+                required: false
+          - name: "facts"
+            label: "Project Facts"
+            widget: "list"
+            required: false
+            fields:
+              - name: "label"
+                label: "Label"
+                widget: "string"
+              - name: "value"
+                label: "Value"
+                widget: "string"
+          - name: "note"
+            label: "Portfolio Note"
+            widget: "text"
+            required: false
+          - name: "skills"
+            label: "Skills"
+            widget: "string"
+            required: false
+          - name: "next_project"
+            label: "Next Project URL"
+            widget: "string"
+            required: false
       - name: "body"
         label: "Content"
         widget: "richtext"

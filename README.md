@@ -1,6 +1,6 @@
 # Portfolio — GitHub Pages
 
-GitHub Pages builds this portfolio with Jekyll. The existing case studies have their original HTML URLs. Sveltia CMS entries in `_projects` build to `/projects/<slug>/` and appear in Selected work on the homepage.
+GitHub Pages builds this portfolio with Jekyll. All projects live in `_projects` and appear in Selected work. The seven migrated case studies keep their original HTML URLs through their `permalink` fields. New projects build to `/projects/<slug>/`.
 
 ## Preview
 With Ruby and the `github-pages` gem installed, run `jekyll serve` from the repository root. Open the local address shown by Jekyll and visit `/design-system.html` for the component examples.
@@ -11,6 +11,8 @@ Set **Settings → Pages → Source** to **GitHub Actions** if it is not already
 ## Author projects
 
 Open `/admin/` and select **Projects**. **Content** is the opening Markdown body. Add and reorder items under **Content Modules** to control the rest of the page. Use **Homepage Filters** to include the project when a visitor selects a category. Every entry appears under **All work**. **Tags** appear on the project page.
+
+Expand **Case Study Details** to edit a migrated project's cover artwork, intro, facts, and next-project link. **Homepage Order** places numbered projects first, starting at 1. Projects with no number follow them.
 
 The editor supports rich text in **Content**, **Rich Text**, and **Callout**. Its built-in preview uses the portfolio stylesheet on Sveltia's field markup. To view the full Jekyll layout, build the site or open the published project. Use a direct MP4 or WebM file URL or upload the file when adding a **Video** module. Add WebVTT captions for videos with speech.
 

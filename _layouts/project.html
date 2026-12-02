@@ -1,17 +1,37 @@
 ---
 layout: portfolio
 ---
+{% assign details = page.project_details %}
 <header class="casehero">
   <a class="back" href="{{ '/' | relative_url }}#work">← Back to selected work</a>
+  {% if details.eyebrow %}<p class="eyebrow">{{ details.eyebrow | escape }}</p>{% endif %}
   <h1>{{ page.title | escape }}</h1>
-  {% if page.description %}<p class="intro">{{ page.description | escape }}</p>{% endif %}
+  {% assign intro = page.description %}
+  {% if details.eyebrow %}{% assign intro = details.intro %}{% endif %}
+  {% if intro and intro != '' %}<p class="intro">{{ intro | escape }}</p>{% endif %}
   {% include components/tags.html item=page %}
   {% if page.cover %}
     {% capture cover_url %}{% include components/url.html path=page.cover %}{% endcapture %}
     <img class="project-cover" src="{{ cover_url | strip | escape }}" alt="{{ page.cover_alt | escape }}">
+  {% elsif details.artwork.headline %}
+    {% assign caption = details.artwork.project_caption | default: details.artwork.caption %}
+    {% include components/artwork.html art=details.artwork caption=caption %}
   {% endif %}
 </header>
+{% if details.facts.size > 0 %}
+  <div class="caseinfo">
+    {% for fact in details.facts %}
+      <div><span class="mono">{{ fact.label | escape }}</span><p>{{ fact.value | escape }}</p></div>
+    {% endfor %}
+  </div>
+{% endif %}
 <article class="casebody">
   {% include components/rich_text.html html=content %}
   {% include modules.html items=page.modules %}
+  {% if details.note %}<p class="notice">{{ details.note | escape }}</p>{% endif %}
+  {% if details.skills %}<p class="mono">{{ details.skills | escape }}</p>{% endif %}
+  {% if details.next_project %}
+    {% capture next_url %}{% include components/url.html path=details.next_project %}{% endcapture %}
+    <a class="pill" href="{{ next_url | strip | escape }}">Next project ↗</a>
+  {% endif %}
 </article>

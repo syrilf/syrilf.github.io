@@ -3,10 +3,14 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  {% if page.project_details.meta_description %}
+    <meta name="description" content="{{ page.project_details.meta_description | escape }}">
+  {% endif %}
   <title>{{ page.title | escape }} | Syril Fernandez</title>
   <link rel="stylesheet" href="{{ '/style.css' | relative_url }}">
 </head>
 <body>
+  <a class="skip" href="#main" style="position:absolute;left:-9999px" onfocus="this.style.left='12px'" onblur="this.style.left='-9999px'">Skip to content</a>
   <header class="wrap nav">
     <a class="logo" href="{{ '/' | relative_url }}" aria-label="Home">SF.</a>
     <nav class="navlinks" aria-label="Main navigation">
@@ -16,6 +20,17 @@
       <a href="{{ '/' | relative_url }}#contact">Contact ↗</a>
     </nav>
   </header>
-  <main class="wrap">{{ content }}</main>
+  <main class="wrap" id="main">{{ content }}</main>
+  {% if page.project_details %}
+    <footer class="footer" id="contact">
+      <div class="wrap">
+        <span class="eyebrow">Open to meaningful collaborations</span>
+        <h2>Let's make<br>something matter.</h2>
+        <p>Product communication · Content strategy · Design</p>
+        <p><a href="{{ '/' | relative_url }}#contact">Contact ↗</a></p>
+        <div class="footline"><span>© Syril Fernandez</span><a href="{{ '/' | relative_url }}">Back to home ↑</a></div>
+      </div>
+    </footer>
+  {% endif %}
 </body>
 </html>

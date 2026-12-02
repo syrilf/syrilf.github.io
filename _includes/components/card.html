@@ -9,6 +9,8 @@
     {% capture card_image_url %}{% include components/url.html path=card_image %}{% endcapture %}
     {% assign card_alt = include.item.cover_alt | default: include.item.alt %}
     <img class="card-image" src="{{ card_image_url | strip | escape }}" alt="{{ card_alt | escape }}" loading="lazy">
+  {% elsif include.homepage and include.item.project_details.artwork.headline %}
+    {% include components/artwork.html art=include.item.project_details.artwork caption=include.item.project_details.artwork.caption %}
   {% elsif include.homepage %}
     <div class="art art-default" aria-hidden="true">
       <span class="mono">Selected work</span>
@@ -16,7 +18,7 @@
     </div>
   {% endif %}
   {% if include.homepage %}
-    <h3>{{ include.item.title | escape }} ↗</h3>
+    <h3>{{ include.item.project_details.card_title | default: include.item.title | escape }} ↗</h3>
   {% else %}
     <h3><a href="{{ card_url | strip | escape }}">{{ include.item.title | escape }} ↗</a></h3>
   {% endif %}

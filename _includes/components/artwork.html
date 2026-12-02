@@ -1,0 +1,6 @@
+{% assign art = include.art %}
+<div class="art art-default" style="--tile:{{ art.background | escape }};--tileink:{{ art.foreground | escape }}">
+  <span class="mono">{{ art.label | escape }}</span>
+  <b>{{ art.headline | escape }}</b>
+  <span class="mono">{{ include.caption | escape }}</span>
+</div>
