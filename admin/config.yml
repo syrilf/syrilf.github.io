@@ -292,3 +292,37 @@ collections:
               - name: "content"
                 label: "Content"
                 widget: "richtext"
+  - name: "portfolio_collections"
+    label: "Portfolio Collections"
+    files:
+      - name: "and_academy"
+        label: "Graphic Design — AND Academy"
+        file: "_projects/and-academy.html"
+        format: "yaml-frontmatter"
+        preview_path: "/and-academy.html"
+        fields:
+          - { name: "title", label: "Page Heading", widget: "string" }
+          - { name: "description", label: "Homepage Description", widget: "text" }
+          - { name: "permalink", label: "Page URL", widget: "hidden", default: "/and-academy.html" }
+          - { name: "homepage_order", label: "Homepage Order", widget: "number", value_type: "int", min: 1 }
+          - { name: "categories", label: "Homepage Filters", widget: "hidden", default: ["design"] }
+          - name: "project_details"
+            label: "Page Details"
+            widget: "object"
+            fields:
+              - { name: "card_title", label: "Homepage Card Title", widget: "string" }
+              - { name: "eyebrow", label: "Page Label", widget: "string" }
+              - { name: "intro", label: "Intro", widget: "text" }
+              - { name: "meta_description", label: "Search Description", widget: "text" }
+              - name: "facts"
+                label: "Project Facts"
+                widget: "list"
+                fields:
+                  - { name: "label", label: "Label", widget: "string" }
+                  - { name: "value", label: "Value", widget: "string" }
+          - name: "body"
+            label: "Page Content (HTML)"
+            widget: "code"
+            default_language: "html"
+            allow_language_selection: false
+            output_code_only: true

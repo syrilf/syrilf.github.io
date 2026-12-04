@@ -49,6 +49,35 @@
 .module-rich-text img { max-width: 100%; height: auto; }
 .module-rich-text pre { overflow: auto; }
 
+.academy-project {
+  margin-top: var(--space-section);
+  padding-top: var(--space-large);
+  border-top: 1px solid var(--line);
+}
+
+.academy-project h2 { margin-top: 0; }
+.academy-collection a { text-decoration: underline; }
+.academy-project p.academy-discipline {
+  color: var(--muted);
+  font: .875rem var(--font-mono);
+}
+
+.academy-project details {
+  margin-top: var(--space-medium);
+  padding: var(--space-medium);
+  border: 1px solid var(--line);
+}
+
+.academy-project summary {
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.academy-project summary:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 4px;
+}
+
 .module-tags {
   display: flex;
   flex-wrap: wrap;
