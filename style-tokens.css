@@ -1,0 +1,10 @@
+---
+layout: null
+---
+:root {
+{% for group in site.data.site_styles -%}
+  {% for setting in group[1] -%}
+  --{{ setting[0] | replace: '_', '-' }}: {{ setting[1] }};
+  {% endfor -%}
+{% endfor -%}
+}

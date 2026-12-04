@@ -20,6 +20,12 @@ The editor supports rich text in **Content**, **Rich Text**, and **Callout**. It
 
 Add its fields to the `modules.types` list in `admin/config.yml`, create the matching `_includes/components/<type>.html` include, and add the type to `_includes/modules.html`. Add sample data in `_data/design_system.yml` and component styles in `components.css`.
 
+## Define site styles
+
+Open `/design-system.html` for the named elements, current values, and component examples. In Sveltia, open **Design System → Site Styles** to edit shared colors, typography, spacing, and layout. The editor saves to `_data/site_styles.yml`, which you can also edit directly. Jekyll turns those settings into CSS variables in `style-tokens.css`.
+
+Element-specific rules live in `style.css` and `components.css`. To change a single project's typographic cover colors, open that project's **Case Study Details → Typographic Cover**.
+
 ## Before publishing
 - Replace the draft contact text in the footer of every HTML page with actual email and LinkedIn links.
 - Review case-study claims and remove draft notices after verification.

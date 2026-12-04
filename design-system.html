@@ -6,13 +6,138 @@ title: Design system
   <h1>{{ page.title }}</h1>
 </header>
 <div class="casebody">
-  <h2>Color</h2>
-  <ul class="palette">
-    <li><span class="swatch swatch-background"></span>Background</li>
-    <li><span class="swatch swatch-ink"></span>Ink</li>
-    <li><span class="swatch swatch-muted"></span>Muted text</li>
-    <li><span class="swatch swatch-line"></span>Border</li>
-    <li><span class="swatch swatch-accent"></span>Accent</li>
-  </ul>
+  <p><a class="pill" href="{{ '/admin/#/collections/design_system/entries/site_styles' | relative_url }}">Edit Site Styles in Sveltia</a></p>
+  <h2>Shared style settings</h2>
+  <h3>Colors</h3>
+  <dl class="style-reference">
+    <div>
+      <dt>Page background <code>--bg</code></dt>
+      <dd><span class="style-swatch" style="background: var(--bg)" aria-hidden="true"></span> <code>{{ site.data.site_styles.colors.bg | escape }}</code> · Page canvas and footer text</dd>
+    </div>
+    <div>
+      <dt>Primary text <code>--ink</code></dt>
+      <dd><span class="style-swatch" style="background: var(--ink)" aria-hidden="true"></span> <code>{{ site.data.site_styles.colors.ink | escape }}</code> · Headings, body copy and footer background</dd>
+    </div>
+    <div>
+      <dt>Secondary text <code>--muted</code></dt>
+      <dd><span class="style-swatch" style="background: var(--muted)" aria-hidden="true"></span> <code>{{ site.data.site_styles.colors.muted | escape }}</code> · Card descriptions, captions and notices</dd>
+    </div>
+    <div>
+      <dt>Borders and dividers <code>--line</code></dt>
+      <dd><span class="style-swatch" style="background: var(--line)" aria-hidden="true"></span> <code>{{ site.data.site_styles.colors.line | escape }}</code> · Navigation, cards, tags and section rules</dd>
+    </div>
+    <div>
+      <dt>Accent <code>--accent</code></dt>
+      <dd><span class="style-swatch" style="background: var(--accent)" aria-hidden="true"></span> <code>{{ site.data.site_styles.colors.accent | escape }}</code> · Primary action and default project artwork</dd>
+    </div>
+    <div>
+      <dt>Focus and callout accent <code>--focus</code></dt>
+      <dd><span class="style-swatch" style="background: var(--focus)" aria-hidden="true"></span> <code>{{ site.data.site_styles.colors.focus | escape }}</code> · Keyboard focus, quotes and callouts</dd>
+    </div>
+    <div>
+      <dt>Hero emphasis <code>--hero-emphasis</code></dt>
+      <dd><span class="style-swatch" style="background: var(--hero-emphasis)" aria-hidden="true"></span> <code>{{ site.data.site_styles.colors.hero_emphasis | escape }}</code> · Highlighted phrase in the home headline</dd>
+    </div>
+    <div>
+      <dt>Notice accent <code>--notice-accent</code></dt>
+      <dd><span class="style-swatch" style="background: var(--notice-accent)" aria-hidden="true"></span> <code>{{ site.data.site_styles.colors.notice_accent | escape }}</code> · Notice border</dd>
+    </div>
+    <div>
+      <dt>Footer divider <code>--footer-rule</code></dt>
+      <dd><span class="style-swatch" style="background: var(--footer-rule)" aria-hidden="true"></span> <code>{{ site.data.site_styles.colors.footer_rule | escape }}</code> · Footer bottom row</dd>
+    </div>
+  </dl>
+  <h3>Typography</h3>
+  <dl class="style-reference">
+    <div>
+      <dt>Heading and body font <code>--font-body</code></dt>
+      <dd><code>{{ site.data.site_styles.typography.font_body | escape }}</code> · Headlines and main text</dd>
+    </div>
+    <div>
+      <dt>Label font <code>--font-mono</code></dt>
+      <dd><code>{{ site.data.site_styles.typography.font_mono | escape }}</code> · Eyebrows, metadata, tags and captions</dd>
+    </div>
+    <div>
+      <dt>Home hero heading <code>--font-home-title</code></dt>
+      <dd><code>{{ site.data.site_styles.typography.font_home_title | escape }}</code> · Home hero headline</dd>
+    </div>
+    <div>
+      <dt>Case study heading <code>--font-case-title</code></dt>
+      <dd><code>{{ site.data.site_styles.typography.font_case_title | escape }}</code> · Project, profile and style reference headlines</dd>
+    </div>
+    <div>
+      <dt>Homepage section heading <code>--font-section-title</code></dt>
+      <dd><code>{{ site.data.site_styles.typography.font_section_title | escape }}</code> · Selected work and Journal headings</dd>
+    </div>
+    <div>
+      <dt>Intro text <code>--font-intro</code></dt>
+      <dd><code>{{ site.data.site_styles.typography.font_intro | escape }}</code> · Home and project lead paragraphs</dd>
+    </div>
+    <div>
+      <dt>Article section heading <code>--font-article-title</code></dt>
+      <dd><code>{{ site.data.site_styles.typography.font_article_title | escape }}</code> · Case study and AND Academy section headings</dd>
+    </div>
+    <div>
+      <dt>Article body text <code>--font-article-body</code></dt>
+      <dd><code>{{ site.data.site_styles.typography.font_article_body | escape }}</code> · Case study, profile and collection paragraphs</dd>
+    </div>
+    <div>
+      <dt>Subheading and card title <code>--font-subheading</code></dt>
+      <dd><code>{{ site.data.site_styles.typography.font_subheading | escape }}</code> · Article subheadings and project card titles</dd>
+    </div>
+    <div>
+      <dt>Metadata label <code>--font-label</code></dt>
+      <dd><code>{{ site.data.site_styles.typography.font_label | escape }}</code> · Eyebrows, mono labels and metadata</dd>
+    </div>
+  </dl>
+  <h3>Spacing and layout</h3>
+  <dl class="style-reference">
+    <div>
+      <dt>Small spacing <code>--space-small</code></dt>
+      <dd><code>{{ site.data.site_styles.layout.space_small | escape }}</code> · Tag gaps and caption offsets</dd>
+    </div>
+    <div>
+      <dt>Medium spacing <code>--space-medium</code></dt>
+      <dd><code>{{ site.data.site_styles.layout.space_medium | escape }}</code> · Media grids and disclosure padding</dd>
+    </div>
+    <div>
+      <dt>Large spacing <code>--space-large</code></dt>
+      <dd><code>{{ site.data.site_styles.layout.space_large | escape }}</code> · Content card and callout padding</dd>
+    </div>
+    <div>
+      <dt>Module spacing <code>--space-section</code></dt>
+      <dd><code>{{ site.data.site_styles.layout.space_section | escape }}</code> · Space between content modules and collection projects</dd>
+    </div>
+    <div>
+      <dt>Pill radius <code>--radius-pill</code></dt>
+      <dd><code>{{ site.data.site_styles.layout.radius_pill | escape }}</code> · Action links, filter buttons and tags</dd>
+    </div>
+    <div>
+      <dt>Article width <code>--reading-width</code></dt>
+      <dd><code>{{ site.data.site_styles.layout.reading_width | escape }}</code> · Case studies and professional profile</dd>
+    </div>
+    <div>
+      <dt>Site width <code>--site-width</code></dt>
+      <dd><code>{{ site.data.site_styles.layout.site_width | escape }}</code> · Navigation, homepage and footer content</dd>
+    </div>
+    <div>
+      <dt>Card aspect ratio <code>--card-ratio</code></dt>
+      <dd><code>{{ site.data.site_styles.layout.card_ratio | escape }}</code> · Project tiles, gallery images and mobile typographic covers</dd>
+    </div>
+  </dl>
+
+  <h2>Named elements</h2>
+  <dl class="style-reference">
+    <div><dt>Site header and navigation</dt><dd>Wordmark <code>.logo</code>, primary menu <code>.navlinks</code>, and keyboard skip link <code>.skip</code>.</dd></div>
+    <div><dt>Home hero</dt><dd>Headline and highlighted phrase <code>.hero h1</code>, lead paragraph <code>.intro</code>, experience stamp <code>.stamp</code>, and primary action <code>.pill</code>.</dd></div>
+    <div><dt>Selected Work</dt><dd>Section heading and project count <code>.sectionhead</code>, filter buttons <code>.filter</code>, project grid <code>.projects</code>, and project card <code>.project</code> with a typographic tile <code>.art</code> or cover image <code>.card-image</code>.</dd></div>
+    <div><dt>About, Journal and profile</dt><dd>Split introduction <code>.split</code>, journal entry <code>.journalrow</code>, and professional profile link <code>.resume</code>.</dd></div>
+    <div><dt>Case study</dt><dd>Back link <code>.back</code>, eyebrow <code>.eyebrow</code>, case hero <code>.casehero</code>, cover <code>.project-cover</code>, facts strip <code>.caseinfo</code>, reading column <code>.casebody</code>, and notice <code>.notice</code>.</dd></div>
+    <div><dt>AND Academy collection</dt><dd>Project jump list <code>.academy-collection nav</code>, project section <code>.academy-project</code>, discipline label <code>.academy-discipline</code>, discipline tags, Behance link, and design decisions disclosure <code>details</code> with its <code>summary</code> control.</dd></div>
+    <div><dt>Case study modules</dt><dd>Section heading, rich text, tag list, linked card, image and caption, gallery, video, quote, metrics, and callout. Live examples appear below.</dd></div>
+    <div><dt>Site footer</dt><dd>Contact heading and links <code>.footer</code>, with a copyright and home link row <code>.footline</code>.</dd></div>
+  </dl>
+
+  <h2>Component examples</h2>
   {% include modules.html items=site.data.design_system %}
 </div>
