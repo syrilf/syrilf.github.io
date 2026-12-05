@@ -31,6 +31,20 @@
 .module-rich-text img { max-width: 100%; height: auto; }
 .module-rich-text pre { overflow: auto; }
 
+.module-rich-text table {
+  width: 100%;
+  table-layout: fixed;
+  border-collapse: collapse;
+}
+
+.module-rich-text :is(th, td) {
+  padding: var(--space-small);
+  border-bottom: 1px solid var(--line);
+  text-align: left;
+  vertical-align: top;
+  overflow-wrap: anywhere;
+}
+
 .academy-project {
   margin-top: var(--space-section);
   padding-top: var(--space-large);

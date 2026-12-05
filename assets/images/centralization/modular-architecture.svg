@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 490" role="img" aria-labelledby="title desc"><title id="title">Modular content architecture</title><desc id="desc">Seven application documents link to one central Events chapter. The local documents retain event definitions and brief event action introductions.</desc><rect width="840" height="490" rx="16" fill="#f5f3ee"/><g font-family="Arial, sans-serif" fill="#171714">
+<text x="30" y="42" font-size="24" font-weight="700" text-anchor="start">Local context, shared knowledge</text>
+<rect x="36" y="73" width="91" height="122" rx="5" fill="#fffdf7" stroke="#a7a39a"/>
+<text x="81" y="96" font-size="15" font-weight="600" text-anchor="middle">App 1</text>
+<rect x="43" y="109" width="77" height="29" rx="5" fill="#c5dceb" stroke="#7295aa"/>
+<text x="81" y="128" font-size="12" font-weight="500" text-anchor="middle">Definition</text>
+<text x="81" y="157" font-size="12" font-weight="400" text-anchor="middle">Brief action</text>
+<text x="81" y="172" font-size="12" font-weight="400" text-anchor="middle">intro + link</text>
+<path d="M81 195V218 L420 263" fill="none" stroke="#65916f" stroke-width="1.7"/>
+<rect x="147" y="73" width="91" height="122" rx="5" fill="#fffdf7" stroke="#a7a39a"/>
+<text x="192" y="96" font-size="15" font-weight="600" text-anchor="middle">App 2</text>
+<rect x="154" y="109" width="77" height="29" rx="5" fill="#c5dceb" stroke="#7295aa"/>
+<text x="192" y="128" font-size="12" font-weight="500" text-anchor="middle">Definition</text>
+<text x="192" y="157" font-size="12" font-weight="400" text-anchor="middle">Brief action</text>
+<text x="192" y="172" font-size="12" font-weight="400" text-anchor="middle">intro + link</text>
+<path d="M192 195V218 L420 263" fill="none" stroke="#65916f" stroke-width="1.7"/>
+<rect x="258" y="73" width="91" height="122" rx="5" fill="#fffdf7" stroke="#a7a39a"/>
+<text x="303" y="96" font-size="15" font-weight="600" text-anchor="middle">App 3</text>
+<rect x="265" y="109" width="77" height="29" rx="5" fill="#c5dceb" stroke="#7295aa"/>
+<text x="303" y="128" font-size="12" font-weight="500" text-anchor="middle">Definition</text>
+<text x="303" y="157" font-size="12" font-weight="400" text-anchor="middle">Brief action</text>
+<text x="303" y="172" font-size="12" font-weight="400" text-anchor="middle">intro + link</text>
+<path d="M303 195V218 L420 263" fill="none" stroke="#65916f" stroke-width="1.7"/>
+<rect x="369" y="73" width="91" height="122" rx="5" fill="#fffdf7" stroke="#a7a39a"/>
+<text x="414" y="96" font-size="15" font-weight="600" text-anchor="middle">App 4</text>
+<rect x="376" y="109" width="77" height="29" rx="5" fill="#c5dceb" stroke="#7295aa"/>
+<text x="414" y="128" font-size="12" font-weight="500" text-anchor="middle">Definition</text>
+<text x="414" y="157" font-size="12" font-weight="400" text-anchor="middle">Brief action</text>
+<text x="414" y="172" font-size="12" font-weight="400" text-anchor="middle">intro + link</text>
+<path d="M414 195V218 L420 263" fill="none" stroke="#65916f" stroke-width="1.7"/>
+<rect x="480" y="73" width="91" height="122" rx="5" fill="#fffdf7" stroke="#a7a39a"/>
+<text x="525" y="96" font-size="15" font-weight="600" text-anchor="middle">App 5</text>
+<rect x="487" y="109" width="77" height="29" rx="5" fill="#c5dceb" stroke="#7295aa"/>
+<text x="525" y="128" font-size="12" font-weight="500" text-anchor="middle">Definition</text>
+<text x="525" y="157" font-size="12" font-weight="400" text-anchor="middle">Brief action</text>
+<text x="525" y="172" font-size="12" font-weight="400" text-anchor="middle">intro + link</text>
+<path d="M525 195V218 L420 263" fill="none" stroke="#65916f" stroke-width="1.7"/>
+<rect x="591" y="73" width="91" height="122" rx="5" fill="#fffdf7" stroke="#a7a39a"/>
+<text x="636" y="96" font-size="15" font-weight="600" text-anchor="middle">App 6</text>
+<rect x="598" y="109" width="77" height="29" rx="5" fill="#c5dceb" stroke="#7295aa"/>
+<text x="636" y="128" font-size="12" font-weight="500" text-anchor="middle">Definition</text>
+<text x="636" y="157" font-size="12" font-weight="400" text-anchor="middle">Brief action</text>
+<text x="636" y="172" font-size="12" font-weight="400" text-anchor="middle">intro + link</text>
+<path d="M636 195V218 L420 263" fill="none" stroke="#65916f" stroke-width="1.7"/>
+<rect x="702" y="73" width="91" height="122" rx="5" fill="#fffdf7" stroke="#a7a39a"/>
+<text x="747" y="96" font-size="15" font-weight="600" text-anchor="middle">App 7</text>
+<rect x="709" y="109" width="77" height="29" rx="5" fill="#c5dceb" stroke="#7295aa"/>
+<text x="747" y="128" font-size="12" font-weight="500" text-anchor="middle">Definition</text>
+<text x="747" y="157" font-size="12" font-weight="400" text-anchor="middle">Brief action</text>
+<text x="747" y="172" font-size="12" font-weight="400" text-anchor="middle">intro + link</text>
+<path d="M747 195V218 L420 263" fill="none" stroke="#65916f" stroke-width="1.7"/>
+<rect x="170" y="263" width="500" height="145" rx="10" fill="#d9e7d5" stroke="#65916f"/>
+<text x="420" y="298" font-size="24" font-weight="700" text-anchor="middle">Central Events chapter</text>
+<text x="420" y="326" font-size="17" font-weight="400" text-anchor="middle">First-level documentation entry</text>
+<text x="420" y="354" font-size="17" font-weight="400" text-anchor="middle">Concepts • Classification • How it works</text>
+<text x="420" y="380" font-size="17" font-weight="400" text-anchor="middle">Configuration • Detailed event actions</text>
+<text x="420" y="451" font-size="17" font-weight="400" text-anchor="middle">Shared content ownership aligned with the IEP team.</text>
+</g></svg>
