@@ -19,7 +19,7 @@ categories:
 permalink: /alm-summit.html
 homepage_order: 9
 project_details:
-  card_title: SAP ALM Summit APJ
+  card_title: Marketing SAP ALM Summit
   eyebrow: Case study / SAP ALM Summit APJ / Event marketing
   intro: Scaling people-led event marketing through visual communication, creative enablement and community storytelling.
   meta_description: Across the 2024 and 2025 SAP ALM Summit APJ editions, I contributed to event design and marketing, then scaled people-led video communication through a five-member production team, editorial support and real-time community storytelling.
