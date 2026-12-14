@@ -72,7 +72,7 @@ modules:
       Alongside these deliverables, we interviewed speakers, thought leaders and leaders within the SAP Cloud ALM community. We shot, edited, published the pre-event videos on LinkedIn to build interest and anticipation.
   - type: heading
     text: The strategic insight
-    level: h2
+    level: h3
   - type: rich_text
     content: Our experience in 2024 suggested that people talking about their work created a stronger personal connection than impersonal promotional posts. We saw an opportunity to draw on the credibility and professional networks of the people behind the product. Although video production was resource-intensive, product owners and leaders were willing to participate when given guidance and production support. This informed our decision to scale the approach in 2025.
   - type: image
@@ -89,7 +89,7 @@ modules:
       We established a repeatable production model that made it easier for more experts to participate.
   - type: heading
     text: Producing videos for product owners to share
-    level: h2
+    level: h3
   - type: rich_text
     content: |-
       I assembled a team of two editors and two volunteers, making five members including myself. The editors and I shot and edited videos, while the volunteers managed participant communication and content delivery schedules.
@@ -97,7 +97,7 @@ modules:
       We provided product owners with prompts and guidelines, requested scripts before recording and offered editorial suggestions. Shared templates and event-specific colour codes provided a consistent visual language. Completed videos were delivered to product owners for sharing through their personal LinkedIn profiles. The aim was to support their personal brands while amplifying event communication through professional networks.
   - type: heading
     text: Turning an audience into advocates
-    level: h2
+    level: h3
   - type: rich_text
     content: |-
       During the 2025 summit, we extended people-led storytelling to attendees and external thought leaders. In the networking area, we approached potential interviewees and shared questions in advance. We recorded their responses during the following session, then handed footage to editors during the subsequent session for editing and publication. This session-based workflow supported same-day publishing through volunteering team members’ personal LinkedIn profiles.
