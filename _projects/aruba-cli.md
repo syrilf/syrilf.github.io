@@ -1,30 +1,39 @@
 ---
-title: "Aruba CLI Bank"
-description: "UX · Documentation redesign"
-permalink: "/aruba-cli.html"
+title: A Better Way to Find Commands
+description: UX · Documentation redesign
+cover: ''
+cover_alt: ''
+tags: []
+categories:
+  - design
+  - writing
+permalink: /aruba-cli.html
 homepage_order: 3
-categories: ["design","writing"]
 project_details:
-  card_title: "Aruba CLI Bank"
-  eyebrow: "Case study / 03 / UX · Information architecture · Technical communication"
-  intro: "From fragmented documentation to a unified information experience."
-  meta_description: "A self-initiated redesign of the Aruba CLI Bank, unifying technical reference documentation through intuitive navigation and a modular publishing architecture."
+  card_title: Aruba CLI Bank
+  eyebrow: Case study / 03 / UX · Information architecture · Technical communication
+  intro: From fragmented documentation to a unified information experience.
+  meta_description: A self-initiated redesign of the Aruba CLI Bank, unifying technical reference documentation through intuitive navigation and a modular publishing architecture.
   artwork:
-    background: "#e9bda7"
-    foreground: "#30211d"
-    label: "SF / Selected work / 03"
-    headline: "A better way\nto find commands."
-    caption: "UX · Documentation redesign ↗"
-    project_caption: "Information architecture · Modular design · Development"
+    background: '#e9bda7'
+    foreground: '#30211d'
+    label: SF / Selected work / 03
+    headline: |-
+      A better way
+      to find commands.
+    caption: UX · Documentation redesign ↗
+    project_caption: Information architecture · Modular design · Development
   facts:
-    - label: "Organization / Year"
-      value: "Aruba Networks / 2017"
-    - label: "My role"
-      value: "Initiator, designer and developer"
-    - label: "Duration / Tools"
-      value: "4 months / MadCap Flare, CSS"
-  skills: "UX design / Information architecture / Content strategy / Technical communication / Modular design / CSS"
-  next_project: "/writing-workshops.html"
+    - label: Organization / Year
+      value: Aruba Networks / 2017
+    - label: My role
+      value: Initiator, designer and developer
+    - label: Duration / Tools
+      value: 4 months / MadCap Flare, CSS
+  note: ''
+  skills: UX design / Information architecture / Content strategy / Technical communication / Modular design / CSS
+  next_project: /writing-workshops.html
+modules: []
 ---
 
 ## Overview
