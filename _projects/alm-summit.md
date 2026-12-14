@@ -112,9 +112,9 @@ modules:
     level: h2
   - type: rich_text
     content: |-
-      The 2025 tracker recorded 33 video entries. It lists 30 as published, including 12 pre-event entries and 18 event coverage entries. I was the assigned editor for 13 of those entries, combining creative leadership with hands-on execution.
+      We made 33 videos in 2025, including 12 pre-event videos and 18 event coverage. The content received numerous internal and external reposts. 
 
-      The content received numerous internal and external reposts. By the second year, partners and sponsors had also begun producing their own promotional content ahead of the summit. Video-led marketing has continued in subsequent editions and become a recurring part of summit communication.
+      By the second year, partners and sponsors had also begun producing their own promotional content ahead of the summit. Video-led marketing has continued in subsequent editions and become a recurring part of summit communication.
   - type: heading
     text: Reflection
     level: h2
