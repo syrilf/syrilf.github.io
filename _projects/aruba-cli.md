@@ -10,7 +10,7 @@ categories:
 permalink: /aruba-cli.html
 homepage_order: 3
 project_details:
-  card_title: Aruba CLI Bank
+  card_title: Better Way to Find Commands
   eyebrow: Case study / 03 / UX · Information architecture · Technical communication
   intro: From fragmented documentation to a unified information experience.
   meta_description: A self-initiated redesign of the Aruba CLI Bank, unifying technical reference documentation through intuitive navigation and a modular publishing architecture.
