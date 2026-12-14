@@ -75,10 +75,6 @@ modules:
     level: h3
   - type: rich_text
     content: Our experience in 2024 suggested that people talking about their work created a stronger personal connection than impersonal promotional posts. We saw an opportunity to draw on the credibility and professional networks of the people behind the product. Although video production was resource-intensive, product owners and leaders were willing to participate when given guidance and production support. This informed our decision to scale the approach in 2025.
-  - type: image
-    src: /assets/images/alm-summit/marketing-evolution.svg
-    alt: The 2024 work combined event design and expert interviews. In 2025, the team expanded that format to workshops and live community coverage.
-    caption: Conceptual illustration of how the marketing approach evolved across the two editions.
   - type: heading
     text: 2025 — Scaling the approach
     level: h2
@@ -103,10 +99,6 @@ modules:
       During the 2025 summit, we extended people-led storytelling to attendees and external thought leaders. In the networking area, we approached potential interviewees and shared questions in advance. We recorded their responses during the following session, then handed footage to editors during the subsequent session for editing and publication. This session-based workflow supported same-day publishing through volunteering team members’ personal LinkedIn profiles.
 
       The content covered attendee experiences, perspectives, partner interactions, event recaps and event activities, allowing the community to share its experience while the summit was still underway.
-  - type: image
-    src: /assets/images/alm-summit/production-workflow.svg
-    alt: Before the event, the team briefed speakers, reviewed scripts, recorded and edited videos, then delivered them for LinkedIn sharing. At the event, the team approached interviewees, recorded responses in the next session and edited for same-day publication.
-    caption: Conceptual illustration of the pre-event and live coverage production workflows.
   - type: heading
     text: Impact and legacy
     level: h2
